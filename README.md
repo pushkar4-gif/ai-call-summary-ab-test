@@ -20,16 +20,6 @@ Support agents lose time on after-call notes. Can an AI summary cut after-call w
 | `src/analyze_experiment.py` | Primary test, guardrail, segment cut, SRM check, chart |
 | `results/` | `results.json` and `experiment_summary.png` |
 
-## Run it (works on Windows, Mac, Linux)
-Requires Python 3.9 or newer.
-```bash
-# 1. Open a terminal inside the project folder (the one containing run_all.py)
-# 2. Install the libraries
-pip install -r requirements.txt
-# 3. Run everything with one command
-python run_all.py
-```
-This prints the sample-size table and the experiment results, regenerates `data/simulated_experiment.csv`, and writes `results/results.json` and `results/experiment_summary.png`. The scripts can be run from any folder.
 
 **Troubleshooting**
 - `python` not found: try `python3 run_all.py` (Mac/Linux) or `py run_all.py` (Windows).
